@@ -81,6 +81,7 @@ All official League projects are open source. Explore our repositories, contribu
 | :--- | :--- | :--- | ---: |
 | **[burdaAI](https://github.com/Neuroslop-League/burdaAI)** | *No description yet — probably vibe-coded at 3 AM.* | `Python` `Rust` `C++` | ★ 1 |
 | **[burdaAI-mainsite](https://github.com/Neuroslop-League/burdaAI-mainsite)** | *No description yet — probably vibe-coded at 3 AM.* | `Rust` `CSS` `HTML` | ★ 0 |
+| **[secret-santa](https://github.com/Neuroslop-League/secret-santa)** | *No description yet — probably vibe-coded at 3 AM.* | `JavaScript` `Shell` `HTML` | ★ 0 |
 <!-- PROJECTS:END -->
 
 ---
